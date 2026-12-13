@@ -21,7 +21,7 @@ import (
 
 const (
 	multipartMemoryLimit int64 = 1 << 20 // ~1 MB in-memory, rest is stored on disk
-	maxUploadRequestSize int64 = database.UploadLimitRegular + multipartMemoryLimit
+	maxUploadRequestSize int64 = database.UploadLimitPro + multipartMemoryLimit
 )
 
 // /api/up is the main endpoint for uploading files to the puush service.
